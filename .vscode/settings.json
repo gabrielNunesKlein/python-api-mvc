@@ -1,0 +1,9 @@
+{
+    "python.liting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.pyc": { "when": "$(basename).py"},
+        "**/*.pytest_cache": true
+    }  
+}
